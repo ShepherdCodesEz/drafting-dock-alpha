@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workflow Guide for Civil 3D – Alpha</title>
+<meta name="description" content="Alpha download of Workflow Guide, a step-by-step palette for Autodesk Civil 3D.">
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --ink: #1c2430; --muted: #5a6573; --line: #dde3ea; --bg: #f6f8fa; --card: #fff;
+    --accent: #1f6feb; --accent-ink: #fff; --note: #fff8e6; --note-line: #f0d48a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #e6edf3; --muted: #9aa7b4; --line: #30363d; --bg: #0d1117; --card: #161b22;
+            --accent: #4493f8; --accent-ink: #0d1117; --note: #2b2410; --note-line: #6b5a22; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         color: var(--ink); background: var(--bg); }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .06em;
+           text-transform: uppercase; padding: 2px 10px; border-radius: 999px;
+           border: 1px solid var(--line); color: var(--muted); }
+  h1 { font-size: 36px; line-height: 1.2; margin: 12px 0 8px; }
+  h2 { font-size: 20px; margin: 0 0 12px; }
+  .lead { font-size: 18px; color: var(--muted); margin: 0 0 28px; }
+  .download { display: inline-block; background: var(--accent); color: var(--accent-ink);
+              font-weight: 600; text-decoration: none; padding: 12px 22px; border-radius: 8px; }
+  .download:hover { filter: brightness(1.08); }
+  .sub { font-size: 14px; color: var(--muted); margin: 10px 0 0; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+            padding: 22px 24px; margin-top: 20px; }
+  ol, ul { margin: 0; padding-left: 22px; }
+  li + li { margin-top: 6px; }
+  code { font: 14px ui-monospace, "Cascadia Mono", Consolas, monospace; background: var(--bg);
+         border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
+  .note { background: var(--note); border-color: var(--note-line); }
+  a { color: var(--accent); }
+  footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">Alpha</span>
+  <h1>Workflow Guide for Civil 3D</h1>
+  <p class="lead">A step-by-step palette that sits beside your drawing and ticks steps off as you work.
+    It only reads your drawing. It never changes it.</p>
+
+  <a class="download" href="https://github.com/ShepherdCodesEz/workflow-guide-alpha/releases/latest/download/WorkflowGuide-alpha.zip">Download the alpha (.zip)</a>
+  <p class="sub">Windows, Civil 3D 2025 or 2026. <a href="https://github.com/ShepherdCodesEz/workflow-guide-alpha/releases">All releases and notes</a></p>
+
+  <section>
+    <h2>What you need</h2>
+    <ul>
+      <li>Windows 10 or 11, 64-bit</li>
+      <li>Civil 3D 2025 with <strong>Update 1.4 or later</strong>, or Civil 3D 2026 with <strong>2026.1.2 or later</strong>.
+        These updates move Civil 3D to .NET 10, which the guide needs. Install them from Autodesk Access.</li>
+      <li>No admin rights. The guide installs for your Windows user only.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Install</h2>
+    <ol>
+      <li>Close Civil 3D.</li>
+      <li>Right-click the downloaded zip and choose <strong>Extract All</strong>.</li>
+      <li>Double-click <code>Install.cmd</code> in the extracted folder. If Windows SmartScreen warns about it,
+        click <strong>More info</strong>, then <strong>Run anyway</strong> (the alpha isn't code-signed yet).</li>
+      <li>Start Civil 3D. If it asks whether to load WorkflowGuide, choose <strong>Always Load</strong>.</li>
+      <li>Type <code>WORKFLOWGUIDE</code> to open the palette.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Update or remove</h2>
+    <ul>
+      <li><strong>Update:</strong> download the new zip and run its <code>Install.cmd</code>. Your progress is kept.</li>
+      <li><strong>Remove:</strong> close Civil 3D and run <code>Uninstall.cmd</code>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Report a problem or idea</h2>
+    <ol>
+      <li>In Civil 3D, type <code>WGLOG</code>. It shows today's log folder.</li>
+      <li><a href="https://github.com/ShepherdCodesEz/workflow-guide-alpha/issues/new/choose">Open an issue</a>
+        saying what you were doing and what you expected, and attach the <code>guide-*.log</code> file from that folder.</li>
+    </ol>
+  </section>
+
+  <section class="note">
+    <h2>Alpha terms</h2>
+    <p style="margin:0">This is an early test build, for trying out, not for production work. It is provided as-is,
+      without warranty. Alpha builds stop being supported when the beta starts.</p>
+  </section>
+
+  <footer>Workflow Guide is a working name. Autodesk and Civil 3D are registered trademarks of Autodesk, Inc.
+    This product is not made or endorsed by Autodesk.</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,26 @@
+name: Problem or idea
+description: Something went wrong, or the guide could do better.
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What were you doing?
+      description: Which workflow and step, and what you clicked or typed.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Civil 3D version and update
+      placeholder: e.g. Civil 3D 2025 Update 1.4
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: Type WGLOG in Civil 3D to find today's log folder, then drag the guide-*.log file here. Please remove anything confidential first.
