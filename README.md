@@ -2,6 +2,5 @@
 
 Download page: https://shepherdcodesez.github.io/drafting-dock-alpha/
 
-For internal company use only. This repository holds only the download page and release files for company staff.
-The source code is private.
+This repository holds the download page and release files for coworkers testing the alpha.
 To report a problem, [open an issue](../../issues/new/choose).
